@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables (never push these)
+.env
+client/.env
+server/.env
+
+# Build output
+client/dist/
+client/build/
+
+# Uploads (local files)
+server/uploads/resumes/*
+server/uploads/logos/*
+
+# Prisma generated
+server/node_modules/.prisma/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/

@@ -1,0 +1,12 @@
+{
+  "name": "job-board",
+  "version": "1.0.0",
+  "description": "Full-stack Job Board web application",
+  "scripts": {
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "docker:up": "docker-compose up --build",
+    "docker:down": "docker-compose down"
+  }
+}
